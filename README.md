@@ -13,6 +13,7 @@ There is one folder for each episode, with the same number as the video.
 | 1. What Are Data Structures? | [E001_What_Are_Data_Structures](E001_What_Are_Data_Structures) | Search one million names in two different ways |
 | 2. Your First Program | [E002_Your_First_Program](E002_Your_First_Program) | The setup guide, your first program, two broken programs, the quiz and the challenge |
 | 3. Variables, Values and Text | [E003_Variables_Values_and_Text](E003_Variables_Values_and_Text) | Name your data, mix it with text, ask questions, and fix the robot that baked 23 cakes |
+| 4. Conditions and Loops | [E004_Conditions_and_Loops](E004_Conditions_and_Loops) | Make decisions, repeat a job, get out of a loop that never stops (press Ctrl + C), and teach the robot to refuse 1,000 cakes |
 
 New folders are added as new episodes come out.
 
