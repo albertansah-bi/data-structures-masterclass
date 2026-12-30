@@ -1,1 +1,34 @@
-# data-structures-masterclass
+# The Complete Data Structures Masterclass: course code
+
+The free code files for **The Complete Data Structures Masterclass**, a beginner-friendly video course by [Amber Node](https://www.youtube.com/@AmberNode).
+
+**New to programming?** Start with the [setup guide](E002_Your_First_Program/SETUP_GUIDE.md). It shows you how to install Python and an editor, step by step. Everything is free.
+
+## Find your episode
+
+There is one folder for each episode, with the same number as the video.
+
+| Episode | Folder | What is inside |
+|---|---|---|
+| 1. What Are Data Structures? | [E001_What_Are_Data_Structures](E001_What_Are_Data_Structures) | Search one million names in two different ways |
+| 2. Your First Program | [E002_Your_First_Program](E002_Your_First_Program) | The setup guide, your first program, two broken programs, the quiz and the challenge |
+
+New folders are added as new episodes come out.
+
+## Download the files
+
+1. Select the green **Code** button near the top of this page.
+2. Choose **Download ZIP**.
+3. Open the ZIP file and copy the folder to a place you will remember.
+
+## Run a program
+
+1. Open the episode folder in Visual Studio Code.
+2. Open a file that ends in `.py`.
+3. Select the small triangle at the top right.
+
+Files that start with `broken_` have a mistake in them **on purpose**. They are there so you can practise reading error messages.
+
+## Before you copy
+
+Try typing the code yourself first. Then compare it with the file here. You will make mistakes, and those mistakes will teach you more than copying can.
