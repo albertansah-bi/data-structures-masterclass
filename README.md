@@ -17,6 +17,7 @@ There is one folder for each episode, with the same number as the video.
 | 5. Functions and Lists | [E005_Functions_and_Lists](E005_Functions_and_Lists) | Write your own functions, send values in and get answers back, keep many values in one list, and serve the whole street |
 | 6. Classes and Objects | [E006_Classes_and_Objects](E006_Classes_and_Objects) | Design your own objects, give them jobs to do, link them with arrows, and make sure Mia gets the right cakes |
 | 7. Errors Are Clues | [E007_Errors_Are_Clues](E007_Errors_Are_Clues) | Read an error message, find the missing coins in five steps, write tests that catch a mistake, and try the module test |
+| 8. Data vs Information | [E008_Data_vs_Information](E008_Data_vs_Information) | Sort eight notes in two ways, then find one day in 10,000 sales: first in a pile, then in boxes |
 
 New folders are added as new episodes come out.
 
