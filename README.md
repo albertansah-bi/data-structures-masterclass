@@ -19,6 +19,7 @@ There is one folder for each episode, with the same number as the video.
 | 7. Errors Are Clues | [E007_Errors_Are_Clues](E007_Errors_Are_Clues) | Read an error message, find the missing coins in five steps, write tests that catch a mistake, and try the module test |
 | 8. Data vs Information | [E008_Data_vs_Information](E008_Data_vs_Information) | Sort eight notes in two ways, then find one day in 10,000 sales: first in a pile, then in boxes |
 | 9. Inside RAM | [E009_Inside_RAM](E009_Inside_RAM) | Count the patterns that bits can make, look at the switches inside the number 37, break a byte on purpose, and ask Python for an address |
+| 10. Big O Notation | [E010_Big_O_Notation](E010_Big_O_Notation) | Count the looks for 10, 20 and 40 tickets, cut a million in half, race three plans against the clock, find a double among one million tickets, and light three candles for every guest |
 
 New folders are added as new episodes come out.
 
