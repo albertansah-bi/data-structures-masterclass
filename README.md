@@ -14,6 +14,7 @@ There is one folder for each episode, with the same number as the video.
 | 2. Your First Program | [E002_Your_First_Program](E002_Your_First_Program) | The setup guide, your first program, two broken programs, the quiz and the challenge |
 | 3. Variables, Values and Text | [E003_Variables_Values_and_Text](E003_Variables_Values_and_Text) | Name your data, mix it with text, ask questions, and fix the robot that baked 23 cakes |
 | 4. Conditions and Loops | [E004_Conditions_and_Loops](E004_Conditions_and_Loops) | Make decisions, repeat a job, get out of a loop that never stops (press Ctrl + C), and teach the robot to refuse 1,000 cakes |
+| 5. Functions and Lists | [E005_Functions_and_Lists](E005_Functions_and_Lists) | Write your own functions, send values in and get answers back, keep many values in one list, and serve the whole street |
 
 New folders are added as new episodes come out.
 
