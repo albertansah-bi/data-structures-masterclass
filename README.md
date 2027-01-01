@@ -20,6 +20,7 @@ There is one folder for each episode, with the same number as the video.
 | 8. Data vs Information | [E008_Data_vs_Information](E008_Data_vs_Information) | Sort eight notes in two ways, then find one day in 10,000 sales: first in a pile, then in boxes |
 | 9. Inside RAM | [E009_Inside_RAM](E009_Inside_RAM) | Count the patterns that bits can make, look at the switches inside the number 37, break a byte on purpose, and ask Python for an address |
 | 10. Big O Notation | [E010_Big_O_Notation](E010_Big_O_Notation) | Count the looks for 10, 20 and 40 tickets, cut a million in half, race three plans against the clock, find a double among one million tickets, and light three candles for every guest |
+| 11. Amortised Cost | [E011_Full_Cost](E011_Full_Cost) | Count the candles again, compare the time and the memory of three plans, turn 499,500 moves into 1,023, watch a real Python list grow, and test the robot's new idea |
 
 New folders are added as new episodes come out.
 
