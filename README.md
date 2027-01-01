@@ -23,6 +23,7 @@ There is one folder for each episode, with the same number as the video.
 | 11. Amortised Cost | [E011_Full_Cost](E011_Full_Cost) | Count the candles again, compare the time and the memory of three plans, turn 499,500 moves into 1,023, watch a real Python list grow, and test the robot's new idea |
 | 12. Arrays | [E012_Arrays](E012_Arrays) | Test the robot's idea from the last challenge, do the small sum that finds any place in an array, time a jump against a walk, look inside a Python list, and go one step too far on purpose |
 | 13. Array Operations | [E013_Array_Operations](E013_Array_Operations) | Build your own array with add, insert, delete and find, make two names disappear with the wrong order, and time one name at the back against one at the front |
+| 14. Dynamic Array | [E014_Dynamic_Array](E014_Dynamic_Array) | Build a list that grows by itself and gets smaller again, teach it len, square brackets and a for loop, find the one small number that turns 16,000 moves into 8, and look inside Python's own list |
 
 New folders are added as new episodes come out.
 
