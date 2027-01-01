@@ -25,6 +25,7 @@ There is one folder for each episode, with the same number as the video.
 | 13. Array Operations | [E013_Array_Operations](E013_Array_Operations) | Build your own array with add, insert, delete and find, make two names disappear with the wrong order, and time one name at the back against one at the front |
 | 14. Dynamic Array | [E014_Dynamic_Array](E014_Dynamic_Array) | Build a list that grows by itself and gets smaller again, teach it len, square brackets and a for loop, find the one small number that turns 16,000 moves into 8, and look inside Python's own list |
 | 15. Linear and Binary Search | [E015_Linear_vs_Binary_Search](E015_Linear_vs_Binary_Search) | Look for a name one by one, then write binary search in 12 lines, see why one box in the wrong place breaks it, find out what the tiny + 1 is for, and count the 20 looks for a million names |
+| 16. Bubble Sort and Selection Sort | [E016_Bubble_and_Selection_Sort](E016_Bubble_and_Selection_Sort) | Swap two values without losing one, write bubble sort and selection sort yourself, stop early when the shelf is in order, count the 2 walks and the 14, and race both sorts against Python's own |
 
 New folders are added as new episodes come out.
 
