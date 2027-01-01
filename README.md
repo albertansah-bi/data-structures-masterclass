@@ -21,6 +21,7 @@ There is one folder for each episode, with the same number as the video.
 | 9. Inside RAM | [E009_Inside_RAM](E009_Inside_RAM) | Count the patterns that bits can make, look at the switches inside the number 37, break a byte on purpose, and ask Python for an address |
 | 10. Big O Notation | [E010_Big_O_Notation](E010_Big_O_Notation) | Count the looks for 10, 20 and 40 tickets, cut a million in half, race three plans against the clock, find a double among one million tickets, and light three candles for every guest |
 | 11. Amortised Cost | [E011_Full_Cost](E011_Full_Cost) | Count the candles again, compare the time and the memory of three plans, turn 499,500 moves into 1,023, watch a real Python list grow, and test the robot's new idea |
+| 12. Arrays | [E012_Arrays](E012_Arrays) | Test the robot's idea from the last challenge, do the small sum that finds any place in an array, time a jump against a walk, look inside a Python list, and go one step too far on purpose |
 
 New folders are added as new episodes come out.
 
